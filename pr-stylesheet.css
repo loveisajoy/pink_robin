@@ -8,7 +8,7 @@ body {
     background-image: url('pics/woods_backdrop.jpg');
     background-repeat: no-repeat;
     background-size: cover;
-    height: 150vh;
+    height: 200vh;
     display: flex;
     align-items: center;
     justify-content: center;
